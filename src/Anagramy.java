@@ -12,6 +12,8 @@ public class Anagramy {
      * @param args - nieużywane
      */
     public static void main(String[] args) {
+        //Program na zaliczenie
+        System.out.printf("Program sprawdzający czy 2 napisy są anagramami");
         //wczytanie napisów
         String napis1 = wczytajNapis("Podaj pierwszy napis");
 
